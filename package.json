@@ -1,0 +1,32 @@
+{
+  "name": "recipe-web-backend",
+  "version": "1.0.0",
+  "description": "backend project for recipe web",
+  "main": "src/server.ts",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "migration:drop": "drizzle-kit drop"
+  },
+  "type": "module",
+  "author": "Qousul",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.5.2",
+    "drizzle-kit": "^0.31.5",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "dotenv-expand": "^12.0.3",
+    "drizzle-orm": "^0.44.5",
+    "express": "^5.1.0",
+    "nanoid": "^5.1.6",
+    "pg": "^8.16.3",
+    "postgres": "^3.4.7"
+  }
+}
